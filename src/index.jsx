@@ -3,6 +3,7 @@ import { createStore } from 'redux';
 import { Provider } from 'react-redux';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from 'react-router';
+import { Provider } from 'react-redux';
 import './styles/index.css';
 
 import userReducer from './reducers/userReducer';
@@ -22,6 +23,9 @@ let store = createStore(
   userReducer,
   window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__(),
 );
+
+// Redux
+import store from './redux/store';
 
 const root = createRoot(document.getElementById('root'));
 root.render(

@@ -1,16 +1,10 @@
-import { useDispatch, useSelector } from 'react-redux';
+import { useSelector, useDispatch } from 'react-redux';
+import { switchEmailNotifications } from '../../redux/actions';
 
 // Finally a component that actually uses the props
 const EmailToggle = () => {
+  const user = useSelector((state) => state);
   const dispatch = useDispatch();
-  const notifications = useSelector((state) => state.notifications);
-
-  const handleToggle = () => {
-    dispatch({
-      type: 'user/notifications/email__REQUESTED',
-      payload: !notifications.email,
-    });
-  };
 
   return (
     <div className="drilling-component">
@@ -18,7 +12,7 @@ const EmailToggle = () => {
       <p>Current email notifications: {notifications.email ? 'ON' : 'OFF'}</p>
 
       <button
-        onClick={handleToggle}
+        onClick={() => dispatch(switchEmailNotifications())}
         className={`btn ${
           notifications.email ? 'btn--secondary' : 'btn--success'
         }`}
