@@ -1,12 +1,9 @@
 import React from 'react';
-import { createStore } from 'redux';
 import { Provider } from 'react-redux';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from 'react-router';
 import { Provider } from 'react-redux';
 import './styles/index.css';
-
-import userReducer from './reducers/userReducer';
 
 // Layout
 import Layout from './components/Layout';
@@ -18,11 +15,6 @@ import State from './pages/State';
 import Hooks from './pages/Hooks';
 import OptimisticUpdates from './pages/OptimisticUpdates';
 import Debugging from './pages/Debugging';
-
-let store = createStore(
-  userReducer,
-  window.__REDUX_DEVTOOLS_EXTENSION__ && window.__REDUX_DEVTOOLS_EXTENSION__(),
-);
 
 // Redux
 import store from './redux/store';

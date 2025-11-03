@@ -1,10 +1,14 @@
 import { useEffect, useState } from 'react';
-import { fetchFrom, permissions } from '../utils';
+import { useSelector } from 'react-redux';
+import { fetchFrom } from '../utils';
 
 const Hooks = () => {
   const [users, setUsers] = useState([]);
   const [albums, setAlbums] = useState([]);
   const [posts, setPosts] = useState([]);
+  const permissions = useSelector((state) => state.permissions);
+
+  console.log(permissions);
 
   useEffect(() => {
     fetchFrom('users', setUsers);

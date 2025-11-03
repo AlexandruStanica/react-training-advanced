@@ -53,14 +53,9 @@ export const fetchFrom = async (resource, callback) => {
   }
 };
 
-export const permissions = [
-  'ACCESS_USERS',
-  'ACCESS_ALBUMS',
-  //'ACCESS_PHOTOS',
-  //'ACCESS_TODOS',
-  //'ACCESS_POSTS',
-  //'ACCESS_COMMENTS',
-];
+// export const hasPermission = (permission) => {
+//   return permissions.includes(permission);
+// };
 
 // Junior vibe coder committed 7 months ago.
 // They have since been let go.
