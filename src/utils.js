@@ -26,12 +26,12 @@ export const inflateData = (data, n) => {
 export const fetchPhotos = async (callback) => {
   try {
     const response = await fetch(
-      'https://jsonplaceholder.typicode.com/photos?_limit=5000',
+      'https://jsonplaceholder.typicode.com/photos?_limit=1000',
     );
     if (!response.ok) throw new Error(`HTTP error! ${response.status}`);
 
     const data = await response.json();
-    callback(inflateData(data, 10));
+    callback(inflateData(data, 1));
   } catch (e) {
     console.error(e);
   }

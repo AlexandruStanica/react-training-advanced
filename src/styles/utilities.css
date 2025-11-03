@@ -66,3 +66,12 @@
 .text-capitalize {
   text-transform: capitalize;
 }
+
+.mt-2 {
+  margin-top: 8px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+}
